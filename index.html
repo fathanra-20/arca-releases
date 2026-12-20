@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Arca Money Manager — Arch Linux Pacman Repository</title>
+    <style>
+      body { font-family: system-ui, sans-serif; max-width: 720px; margin: 48px auto; padding: 0 20px; background: #0b0d12; color: #f1f4f9; line-height: 1.6; }
+      h1 { font-family: Georgia, serif; margin-bottom: 8px; }
+      p { color: #a8b1c2; }
+      pre { background: #121620; border: 1px solid rgba(255,255,255,.1); border-radius: 10px; padding: 14px 16px; overflow-x: auto; color: #6ee2b0; }
+      a { color: #6b95ff; }
+    </style>
+  </head>
+  <body>
+    <h1>Arca Money Manager — Pacman Repo</h1>
+    <p>Repositori paket Arch Linux / CachyOS resmi untuk <strong>Arca Money Manager</strong> (Tauri v2 + Rust). Tidak membutuhkan akun AUR.</p>
+    <h2>Instalasi cepat (1 baris)</h2>
+    <pre>curl -fsSL https://raw.githubusercontent.com/fathanra-20/arca-releases/main/install-arch.sh | bash</pre>
+    <h2>Konfigurasi manual <code>/etc/pacman.conf</code></h2>
+    <pre>[arca]
+SigLevel = Optional TrustAll
+Server = https://fathanra-20.github.io/arca-releases/$arch</pre>
+    <pre>paru -Sy arca-money-manager-bin
+# atau:
+sudo pacman -Sy arca-money-manager-bin</pre>
+    <p><a href="https://github.com/fathanra-20/arca-releases/releases">Lihat semua rilis (Windows, Linux, Arch, Android)</a></p>
+  </body>
+</html>
